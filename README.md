@@ -12,10 +12,10 @@
 
 ### 👨‍💻 Men haqimda
 
-- 🔭 Hozirda **[Loyiha nomi](https://github.com/)** ustida ishlayapman
-- 🌱 Chuqur o‘rganyapman: **System Design, Cloud Architecture, AI**
-- 💬 Menga **Backend, Frontend yoki DevOps** bo‘yicha savol berishingiz mumkin
-- 📫 Bog‘lanish uchun: **email@example.com**
+- 🔭 Hozirda **[GAME](https://github.com/)** ustida ishlayapman
+- 🌱 Chuqur o‘rganyapman: **Frontend, AI**
+- 💬 Menga **Frontend va Backend** bo‘yicha savol berishingiz mumkin
+- 📫 Bog‘lanish uchun: **iSalokhiddin_777**
 
 ---
 
