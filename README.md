@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=200&section=header&text=Salom,%20men%20Ismingiz!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a192f,100:00d2ff&height=200&section=header&text=Salom,%20men%20Salohiddin%20Abduqodirov!&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4E4376&center=true&vCenter=true&width=500&lines=Full-Stack+Dasturchi;Open+Source+Ishtirokchisi;Yangi+Texnologiyalar+Izlanuvchisi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Code+%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB+%7C+AI+Master+%F0%9F%A4%96;Yangi+Texnologiyalar+Izlanuvçisi" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,17 +12,17 @@
 
 ### 👨‍💻 Men haqimda
 
-- 🔭 Hozirda **[GAME](https://github.com/)** ustida ishlayapman
-- 🌱 Chuqur o‘rganyapman: **Frontend, AI**
-- 💬 Menga **Frontend va Backend** bo‘yicha savol berishingiz mumkin
-- 📫 Bog‘lanish uchun: **iSalokhiddin_777**
+- 🔭 Hozirda **[GLOBAL BALANCE](https://github.com/)** hamda şaxsiy portfolio loyihalarim ustida işlayapman
+- 🌱 Çuqur örganyapman: **Frontend, AI Video & Web Texnologiyalari**
+- 💬 Menga **Web Dasturlaş, HTML/CSS/JS yoki AI Vositalari** böyiça savol berişingiz mumkin
+- 📫 Boğlaniş uçun: **email@example.com**
 
 ---
 
 ### 🛠 Texnologiyalar va Vositalar
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,postgres,docker,git,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,scss,js,git,github,vscode,linux" />
 </div>
 
 ---
@@ -39,67 +39,13 @@
 ### 🌐 Ijtimoiy Tarmoqlar
 
 <p align="left">
-  <a href="https://t.me/username" target="_blank">
+  <a href="https://t.me/Bosidxon_officall" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/username" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://youtube.com/@SALOHIDDIN_AI" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
-  <a href="https://instagram.com/username" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://salokhiddinuz.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00D2FF?style=for-the-badge&logo=google-chrome&logoColor=black" />
   </a>
 </p>
-
----
-
-## 👨‍💻 Men haqimda
-
-💻 Web Developer | AI Master | Full-Stack Developer
-
-- 💻 Web Developer
-- 🤖 AI Master
-- 🌐 Zamonaviy web saytlar va web ilovalar yarataman.
-- 💡 Yangi texnologiyalarni o‘rganishni yoqtiraman.
-- 🚀 Kelajakda o‘z IT loyihalarimni yaratishni maqsad qilganman.
-- 🇺🇿 Özbekiston, Qo‘qon.
-
----
-
-## ⚡ Texnologiyalar
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,git,github,vscode,linux" />
-
-</div>
-
----
-
-## 🚀 Loyihalarim
-
-| Loyiha | Tavsif |
-|:---|:---|
-| ECONOMIC BALANCE | Iqtisodiy ma'lumotlar bilan ishlash loyihasi |
-| ECONOMIC BALANCE BOT | Iqtisodiy bot loyihasi |
-
----
-
-## 🐍 GitHub Contribution Animation
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake.svg" />
-  <img alt="Contribution animatsiyasi" src="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:123B70&height=120&section=footer"/>
-
-</div>
