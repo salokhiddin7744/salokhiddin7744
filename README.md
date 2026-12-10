@@ -3,7 +3,7 @@
 
 # SALOKHIDDIN
 
-### 💻 Dasturchi | AI Enthusiast | Kelajak Full-Stack Developer
+### 💻 Web Developer | AI Master | Full-Stack Developer
 
 **G‘oyalarni raqamli mahsulotlarga aylantiraman.**
 
@@ -18,7 +18,7 @@
 
 ## 👨‍💻 Men haqimda
 
-FullStack
+💻 Web Developer | AI Master | Full-Stack Developer
 
 - 🌐 Zamonaviy web saytlar va web ilovalar yarataman.
 - 💡 Yangi texnologiyalarni o‘rganishni yoqtiraman.
@@ -65,13 +65,9 @@ FullStack
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:123B70&height=100&section=footer"/>
-
-</div>
-
-
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake.svg" />
   <img alt="Contribution animatsiyasi" src="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/snake.svg" width="100%" />
 </picture>
+</div>
