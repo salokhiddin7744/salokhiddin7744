@@ -4,8 +4,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Code+%F0%9F%A7%91%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB+%7C+AI+Master+%F0%9F%A4%96;Yangi+Texnologiyalar+Izlanuvçisi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Code+%7C+AI+Master;Yangi+Texnologiyalar+Izlanuvcisi" alt="Full-Stack Developer | Code | AI Master" />
   </a>
+</p>
+
+<p align="center">
+  <strong>Full-Stack Developer</strong> · <strong>Code 🧑🏻‍💻 | AI Master 🤖</strong>
 </p>
 
 ---
@@ -30,8 +34,8 @@
 ### 📊 GitHub Statistikasi
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=salokhiddin7744&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salokhiddin7744&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=salokhiddin7744&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=salokhiddin7744&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 <div align="center">
