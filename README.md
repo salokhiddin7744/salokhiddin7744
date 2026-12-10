@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a192f,100:00d2ff&height=200&section=header&text=20Salohiddin%20Abduqodirov!&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a192f,100:00d2ff&height=200&section=header&text=Salohiddin%20Abduqodirov!&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </div>
 
 <p align="center">
@@ -13,16 +13,16 @@
 ### 👨‍💻 Men haqimda
 
 - 🔭 Hozirda **[GAME](https://github.com/salokhiddin7744/game.git)** hamda şaxsiy portfolio loyihalarim ustida işlayapman
-- 🌱 Çuqur örganyapman: **Frontend, AI Video & Web Texnologiyalari**
+- 🌱 Çuqur örganyapman: **Frontend, AI**
 - 💬 Menga **Web Dasturlaş, HTML/CSS/JS yoki AI Vositalari** böyiça savol berişingiz mumkin
-- 📫 Boğlaniş uçun: **email@example.com**
+- 📫 Boğlaniş uçun: **iSalokhiddin_777**
 
 ---
 
 ### 🛠 Texnologiyalar va Vositalar
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,scss,js,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,scss,js,git,github,vscode,linux,windows" />
 </div>
 
 ---
