@@ -61,3 +61,10 @@
     <img src="https://img.shields.io/badge/Portfolio-00D2FF?style=for-the-badge&logo=google-chrome&logoColor=black" />
   </a>
 </p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/github-snake.svg" />
+    <img alt="Github contribution snake" src="https://raw.githubusercontent.com/salokhiddin7744/salokhiddin7744/output/github-snake.svg" />
+  </picture>
+</div>
